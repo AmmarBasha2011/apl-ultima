@@ -1,0 +1,20 @@
+{
+  "name": "ultima",
+  "package": "ultima",
+  "version": "1.0.0",
+  "title": "مكتبة ultima للغة APL",
+  "description": "مكتبة ultima للغة APL. كلمات عربية للغة APL تلف حزمة ultima.",
+  "entry": "ultima_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ultima"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ultima"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ultima"
+}
